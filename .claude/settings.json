@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "available": [
+      {
+        "name": "pdf-helper",
+        "description": "PDF 文件读写、提取、生成、合并、拆分、元数据管理。支持 PyMuPDF (fitz)、pdfplumber、reportlab 等库。",
+        "location": "/var/www/ebook/skills/pdf-helper/SKILL.md"
+      },
+      {
+        "name": "rag-memory",
+        "description": "Junius 私有 RAG 知识库检索。查询项目记忆、教训、配置、API 信息等。用于找回之前做过什么、有什么教训、项目配置等。",
+        "location": "/var/www/ebook/skills/rag-memory/SKILL.md"
+      }
+    ]
+  }
+}

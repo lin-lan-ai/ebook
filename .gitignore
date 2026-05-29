@@ -1,0 +1,27 @@
+# 环境变量（敏感信息）
+.env
+
+# Python虚拟环境
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 备份
+bak_*
+.bak
+*.bak
+
+# 临时文件
+*.log
+*.tmp
